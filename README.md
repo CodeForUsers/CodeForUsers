@@ -1,192 +1,104 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/116436228?v=4" width="120" style="border-radius: 50%; border: 2px solid #334155;" alt="David Carreres Gómez" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="42" alt="" />
 
-# David Carreres Gómez
-### Full Stack Developer · Backend & APIs · Cloud & DevOps
+# Hola, soy David
 
-<p align="center">
-  <a href="https://foredu.es" target="_blank">
-    <img src="https://img.shields.io/badge/FOREDU%20SOLUTIONS%20S.L.-Full%20Stack%20Developer-0f172a?style=flat-square&labelColor=1e293b" alt="FOREDU SOLUTIONS S.L." />
-  </a>
-  <a href="https://github.com/OCA" target="_blank">
-    <img src="https://img.shields.io/badge/OCA-Contributor-714B67?style=flat-square&logo=odoo&logoColor=white&labelColor=1e293b" alt="OCA Contributor" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://carreres.es" target="_blank">
-    <img src="https://img.shields.io/badge/Sitio_Web-carreres.es-0f172a?style=flat-square&logo=googlechrome&logoColor=38bdf8" alt="Sitio Web" />
-  </a>
-  <a href="https://linkedin.com/in/davidcarreresg" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-David%20Carreres%20Gómez-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/CodeForUsers" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-CodeForUsers-0f172a?style=flat-square&logo=github&logoColor=38bdf8" alt="GitHub" />
-  </a>
-</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=38BDF8&background=0F172A00&center=true&vCenter=true&width=680&lines=Desarrollo+Full+Stack+%7C+Python+%7C+FastAPI;Full+Stack+Developer+%40+FOREDU+SOLUTIONS;OCA+Contributor+%7C+Odoo+Community+Association;Arquitectura+de+APIs+REST+%26+Bases+de+Datos;Infraestructura+Cloud%2C+Docker+%26+CI%2FCD;Integraci%C3%B3n+de+Sistemas%2C+APIs+%26+ERP;Construyendo+desde+Valencia%2C+Espa%C3%B1a" alt="Typing SVG" />
+**Desarrollador de software y SysAdmin · Valencia**
 
 </div>
 
----
+<img align="right" src="assets/robo-desk.gif" width="280" alt="Robot pixel art frente a un ordenador" />
 
-## Sobre mí
+Trabajo con **Odoo**, **Python** y **Linux**. En [FOREDU SOLUTIONS S.L.](https://foredu.es) integro módulos, APIs y servidores para el día a día de la empresa.
 
-Desarrollador **Full Stack** en **FOREDU SOLUTIONS S.L.** y colaborador en la **OCA** ([Odoo Community Association](https://github.com/OCA)). Especializado en el diseño, desarrollo y despliegue de **aplicaciones web escalables**, **APIs REST de alto rendimiento** e integración de plataformas empresariales y ERPs. Experiencia transversal que abarca desde la arquitectura de bases de datos y microservicios backend, hasta el despliegue continuo en entornos cloud y la colaboración en software libre.
+También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com/OCA/l10n-spain).
 
-```bash
-david@workstation:~$ curl -s https://carreres.es/profile.json | jq .
-{
-  "name": "David Carreres Gómez",
-  "handle": "@CodeForUsers",
-  "role": "Full Stack Developer",
-  "company": "FOREDU SOLUTIONS S.L.",
-  "location": "Valencia, Spain",
-  "core_competencies": [
-    "Desarrollo Full Stack y arquitectura de aplicaciones web",
-    "Diseño de APIs REST y microservicios de alto rendimiento (FastAPI, Python)",
-    "Modelado relacional, optimización y gestión de bases de datos (PostgreSQL)",
-    "Contenedorización, entornos Linux y pipelines de CI/CD (Docker, GitHub Actions)",
-    "Integración de sistemas, arquitecturas de datos y ecosistemas ERP (Odoo)"
-  ],
-  "focus": "Construcción de software limpio, modular y tolerante a fallos",
-  "interests": [
-    "Open Source & Software Libre",
-    "Arquitectura de software",
-    "Rendimiento y optimización",
-    "Automatización de procesos"
-  ]
-}
-```
-
----
-
-## Servicios y Soluciones
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Desarrollo Full Stack & Web Apps</h4>
-      <p>Construcción de aplicaciones web completas, diseño de interfaces estructuradas y arquitecturas desacopladas orientadas a mantenibilidad y rendimiento.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>APIs REST & Microservicios</h4>
-      <p>Diseño e implementación de servicios backend seguros y de baja latencia con FastAPI y Python, optimizando consultas y estructuras relacionales en PostgreSQL.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Cloud & DevOps</h4>
-      <p>Contenedorización integral con Docker, configuración y securización de servidores Linux, automatización de copias de seguridad, pipelines CI/CD y despliegues con Cloudflare.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Integraciones & Ecosistemas ERP</h4>
-      <p>Sincronización de servicios, conexión de APIs de terceros y desarrollo de extensiones y módulos en plataformas ERP como Odoo, aplicando buenas prácticas y estándares de la comunidad.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Stack Tecnológico
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,html,css,postgres,docker,linux,cloudflare,git,githubactions" alt="Tech Stack" />
-  </a>
-</p>
-
-### Tecnologías Principales
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
----
-
-## Metodología y Buenas Prácticas
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Testing y Calidad</strong><br />
-      Tests unitarios y de integración con <code>Pytest</code> para garantizar estabilidad en cada componente y endpoint.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Arquitectura Limpia & PEP 8</strong><br />
-      Código modular, desacoplado, legible y estrictamente validado con <code>Pydantic</code> y tipado estático.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Entornos Reproducibles</strong><br />
-      Contenedorización con <code>Docker</code> para asegurar paridad absoluta entre desarrollo, staging y producción.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Documentación & OpenAPI</strong><br />
-      APIs completamente autodocumentadas bajo el estándar OpenAPI/Swagger con contratos de datos rigurosos.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>Observabilidad & Resiliencia</strong><br />
-      Trazabilidad estructurada de logs, gestión automática de reintentos y monitorización de servicios en producción.
-    </td>
-  </tr>
-</table>
-
----
-
-## Actividad y Métricas de GitHub
+<br clear="both" />
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=M%C3%B3dulos+Odoo+y+localizaci%C3%B3n+espa%C3%B1ola;APIs+en+Python+y+FastAPI;Servidores+Linux%2C+Docker+y+despliegues;Colaborador+OCA+%C2%B7+l10n-spain" alt="Odoo, Python, Linux y OCA" />
+
 <p>
-  <img src="https://img.shields.io/github/followers/CodeForUsers?label=Seguidores&style=flat-square&color=0f172a&logo=github&logoColor=38bdf8" alt="Seguidores" />
-  <img src="https://img.shields.io/github/repo-size/CodeForUsers/CodeForUsers?label=Tama%C3%B1o%20Repo&style=flat-square&color=0f172a" alt="Repo Size" />
-  <img src="https://img.shields.io/badge/Estado-Disponible%20para%20proyectos-0f172a?style=flat-square&logo=statuspage&logoColor=38bdf8" alt="Status" />
+  <a href="https://carreres.es"><img src="https://img.shields.io/badge/Web-carreres.es-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="carreres.es" /></a>
+  <a href="https://linkedin.com/in/davidcarreresg"><img src="https://img.shields.io/badge/LinkedIn-davidcarreresg-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="mailto:david@carreres.es"><img src="https://img.shields.io/badge/Email-david%40carreres.es-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
+  <a href="https://github.com/OCA/l10n-spain"><img src="https://img.shields.io/badge/OCA-l10n--spain-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="OCA l10n-spain" /></a>
 </p>
 
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=CodeForUsers&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=ffffff&dates=8b949e" alt="GitHub Streak Stats" />
-</a>
+<img src="assets/typing-hands.gif" width="100%" alt="Manos tecleando en un teclado, estilo pixel art" />
 
-<br/><br/>
+</div>
 
-### Historial de Contribuciones
+## En qué trabajo
+
+<table>
+  <tr>
+    <td width="48%" valign="middle">
+      <img src="assets/ops-desk.gif" alt="Puesto de trabajo con varios monitores" />
+    </td>
+    <td width="52%" valign="middle">
+      <h3>Odoo y backend</h3>
+      <p>Módulos a medida, localización española, conectores e integraciones con servicios externos. APIs en Python y FastAPI, con PostgreSQL detrás.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%" valign="middle">
+      <h3>Linux e infraestructura</h3>
+      <p>Servidores Debian y Ubuntu, Docker, Nginx y despliegues. Scripts y automatizaciones para quitar trabajo repetitivo a equipos técnicos.</p>
+    </td>
+    <td width="48%" valign="middle">
+      <img src="assets/hitech-panel.gif" alt="Panel holográfico de monitorización, estilo pixel art" />
+    </td>
+  </tr>
+</table>
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,nginx,git,githubactions" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Nginx, Git y GitHub Actions" />
+
+<p>También trabajo con Odoo, Cloudflare y Bash.</p>
+
+</div>
+
+## Proyectos públicos
+
+| Proyecto | Qué es |
+|---|---|
+| [odoo-dev-superskill](https://github.com/CodeForUsers/odoo-dev-superskill) | Skill y herramientas para crear, revisar y migrar módulos Odoo con criterios OCA, de la 16.0 a la 20.0. |
+| [juanitoAI](https://github.com/CodeForUsers/juanitoAI) | Bot de Telegram con modelos locales servidos por Ollama. |
+| [ovh-dns-updater](https://github.com/CodeForUsers/ovh-dns-updater) | Actualiza registros DNS `A` y `AAAA` en OVH cuando cambia la IP pública. |
+| [l10n-spain](https://github.com/CodeForUsers/l10n-spain) | Fork de trabajo de la localización española de Odoo en la OCA. |
+
+## Actividad
+
+<div align="center">
+
+<img src="assets/night-setup.gif" width="100%" alt="Escritorio de noche con un setup de desarrollo, estilo pixel art" />
+
+<br /><br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeForUsers/CodeForUsers/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeForUsers/CodeForUsers/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/CodeForUsers/CodeForUsers/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img alt="Serpiente de contribuciones en GitHub" src="https://raw.githubusercontent.com/CodeForUsers/CodeForUsers/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
----
+## Contacto
 
-## Contacto y Colaboración
+Si tienes un proyecto de Odoo, backend o Linux, escríbeme.
 
-Disponible para desarrollo de aplicaciones web, arquitectura de software, ingeniería backend e integraciones técnicas:
-
-- **Web:** [carreres.es](https://carreres.es)
-- **LinkedIn:** [davidcarreresg](https://linkedin.com/in/davidcarreresg)
-- **GitHub:** [CodeForUsers](https://github.com/CodeForUsers)
-
----
+- Web: [carreres.es](https://carreres.es)
+- LinkedIn: [davidcarreresg](https://linkedin.com/in/davidcarreresg)
+- Email: [david@carreres.es](mailto:david@carreres.es)
 
 <div align="center">
 
-*Construyendo software útil, limpio y escalable.*
-
-![Profile views](https://komarev.com/ghpvc/?username=CodeForUsers&color=38bdf8&style=flat-square)
+<img src="assets/robo-desk.gif" width="180" alt="" />
 
 </div>
