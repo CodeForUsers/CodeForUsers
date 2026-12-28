@@ -10,7 +10,7 @@
 
 <img align="right" src="assets/robo-desk.gif" width="280" alt="Robot pixel art frente a un ordenador" />
 
-Trabajo con **Odoo**, **Python** y **Linux**. En [FOREDU SOLUTIONS S.L.](https://foredu.es) integro módulos, APIs y servidores para el día a día de la empresa.
+Trabajo con **Odoo**, **Python** y **Linux**. En [FOREDU SOLUTIONS S.L.](https://foredu.es) trabajo como técnico informático y desarrollador de módulos.
 
 También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com/OCA/l10n-spain).
 
