@@ -59,9 +59,7 @@ También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,nginx,git,githubactions" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Nginx, Git y GitHub Actions" />
-<img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
 
-<p>También trabajo con Odoo, Cloudflare y Bash.</p>
 
 </div>
 
@@ -89,6 +87,6 @@ También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com
 
 <div align="center">
 
-<img src="assets/robo-desk.gif" width="180" alt="" />
+Hecho con ❤️
 
 </div>
