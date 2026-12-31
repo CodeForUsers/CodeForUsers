@@ -4,13 +4,13 @@
 
 # Hola, soy David
 
-**Desarrollador de software y SysAdmin · Valencia**
+**Desarrollador de software, Técnico y SysAdmin  · Valencia**
 
 </div>
 
 <img align="right" src="assets/robo-desk.gif" width="280" alt="Robot pixel art frente a un ordenador" />
 
-Trabajo con **Odoo**, **Python** y **Linux**. En [FOREDU SOLUTIONS S.L.](https://foredu.es) trabajo como técnico informático y desarrollador de módulos.
+Trabajo con **Odoo** y **Python**. En [FOREDU SOLUTIONS S.L.](https://foredu.es) trabajo como técnico informático y desarrollador de módulos.
 
 También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com/OCA/l10n-spain).
 
@@ -45,8 +45,8 @@ También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com
   </tr>
   <tr>
     <td width="52%" valign="middle">
-      <h3>Linux e infraestructura</h3>
-      <p>Servidores Debian y Ubuntu, Docker, Nginx y despliegues. Scripts y automatizaciones para quitar trabajo repetitivo a equipos técnicos.</p>
+      <h3>Sistemas Operativos e infraestructura</h3>
+      <p>Windows, distribuciones Linux. Scripts y automatizaciones para quitar trabajo repetitivo a equipos técnicos.</p>
     </td>
     <td width="48%" valign="middle">
       <img src="assets/hitech-panel.gif" alt="Panel holográfico de monitorización, estilo pixel art" />
@@ -59,19 +59,11 @@ También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker,linux,nginx,git,githubactions" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Nginx, Git y GitHub Actions" />
+<img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&amp;logo=odoo&amp;logoColor=white" alt="Odoo" />
 
 <p>También trabajo con Odoo, Cloudflare y Bash.</p>
 
 </div>
-
-## Proyectos públicos
-
-| Proyecto | Qué es |
-|---|---|
-| [odoo-dev-superskill](https://github.com/CodeForUsers/odoo-dev-superskill) | Skill y herramientas para crear, revisar y migrar módulos Odoo con criterios OCA, de la 16.0 a la 20.0. |
-| [juanitoAI](https://github.com/CodeForUsers/juanitoAI) | Bot de Telegram con modelos locales servidos por Ollama. |
-| [ovh-dns-updater](https://github.com/CodeForUsers/ovh-dns-updater) | Actualiza registros DNS `A` y `AAAA` en OVH cuando cambia la IP pública. |
-| [l10n-spain](https://github.com/CodeForUsers/l10n-spain) | Fork de trabajo de la localización española de Odoo en la OCA. |
 
 ## Actividad
 
@@ -90,8 +82,6 @@ También colaboro en la **OCA**, sobre todo en [`l10n-spain`](https://github.com
 </div>
 
 ## Contacto
-
-Si tienes un proyecto de Odoo, backend o Linux, escríbeme.
 
 - Web: [carreres.es](https://carreres.es)
 - LinkedIn: [davidcarreresg](https://linkedin.com/in/davidcarreresg)
